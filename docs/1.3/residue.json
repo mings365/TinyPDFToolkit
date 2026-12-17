@@ -1,0 +1,136 @@
+{
+  "version": "Tiny PDF Toolkit 1.3",
+  "sha256": "a26b51d6ffca4ae6eb50256046b24047e0eb24ef4c5f07ecf284661a40bb8545",
+  "mupdf": "1.28.5",
+  "pikepdf": "10.17.0",
+  "checks": {
+    "positive_control": {
+      "pages": 1,
+      "public_text": true,
+      "objects": 11,
+      "markers": [
+        "RIGHTSECRET",
+        "UNUSEDSECRET",
+        "SUBJECTSECRET",
+        "ATTACHMENTSECRET",
+        "COMMENTSECRET",
+        "280 180 65 35",
+        "320 100 l"
+      ],
+      "red_pixel_run": true,
+      "kept_samples": false,
+      "shortened_line": false,
+      "image_widths": [
+        200
+      ],
+      "attachments": 1,
+      "revisions": 1
+    },
+    "cut_visual": {
+      "pages": 1,
+      "public_text": true,
+      "objects": 11,
+      "markers": [
+        "RIGHTSECRET",
+        "UNUSEDSECRET",
+        "COMMENTSECRET",
+        "280 180 65 35",
+        "320 100 l"
+      ],
+      "red_pixel_run": true,
+      "kept_samples": false,
+      "shortened_line": false,
+      "image_widths": [
+        200
+      ],
+      "attachments": 0,
+      "revisions": 1
+    },
+    "cut_strict": {
+      "pages": 1,
+      "public_text": true,
+      "objects": 8,
+      "markers": [],
+      "red_pixel_run": false,
+      "kept_samples": true,
+      "shortened_line": true,
+      "image_widths": [
+        100
+      ],
+      "attachments": 0,
+      "revisions": 1
+    },
+    "booklet_visual": {
+      "pages": 2,
+      "public_text": true,
+      "objects": 13,
+      "markers": [
+        "RIGHTSECRET",
+        "UNUSEDSECRET",
+        "COMMENTSECRET",
+        "280 180 65 35",
+        "320 100 l"
+      ],
+      "red_pixel_run": true,
+      "kept_samples": false,
+      "shortened_line": false,
+      "image_widths": [
+        200
+      ],
+      "attachments": 0,
+      "revisions": 1
+    },
+    "booklet_strict": {
+      "pages": 2,
+      "public_text": true,
+      "objects": 10,
+      "markers": [],
+      "red_pixel_run": false,
+      "kept_samples": true,
+      "shortened_line": true,
+      "image_widths": [
+        100
+      ],
+      "attachments": 0,
+      "revisions": 1
+    },
+    "nup_visual": {
+      "pages": 1,
+      "public_text": true,
+      "objects": 11,
+      "markers": [
+        "RIGHTSECRET",
+        "UNUSEDSECRET",
+        "COMMENTSECRET",
+        "280 180 65 35",
+        "320 100 l"
+      ],
+      "red_pixel_run": true,
+      "kept_samples": false,
+      "shortened_line": false,
+      "image_widths": [
+        200
+      ],
+      "attachments": 0,
+      "revisions": 1
+    },
+    "nup_strict": {
+      "pages": 1,
+      "public_text": true,
+      "objects": 8,
+      "markers": [],
+      "red_pixel_run": false,
+      "kept_samples": true,
+      "shortened_line": true,
+      "image_widths": [
+        100
+      ],
+      "attachments": 0,
+      "revisions": 1
+    },
+    "boundary_refusal": [
+      "Strict crop rejected [1] A glyph may intersect the cut"
+    ]
+  },
+  "passed": true
+}
